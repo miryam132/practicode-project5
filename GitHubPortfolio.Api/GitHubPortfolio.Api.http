@@ -1,0 +1,11 @@
+@baseUrl = http://localhost:5079
+
+GET {{baseUrl}}/api/portfolio
+
+###
+
+GET {{baseUrl}}/api/repositories/search?name=portfolio&language=C%23&page=1&pageSize=20
+
+###
+
+GET {{baseUrl}}/openapi/v1.json
